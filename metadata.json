@@ -1,0 +1,6 @@
+{
+  "name": "SLY SHOP – Luxury Fashion",
+  "description": "SLY SHOP – Premium Fashion E-Commerce Website. Exclusive fashion collections for men, women, and kids with fast Cash on Delivery across Bangladesh.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
